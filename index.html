@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Night Drone Light Show — Animated ASCII Portrait</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="portrait" aria-label="View from the ground looking up at a night drone show forming an ASCII portrait and sky letters"></canvas>
+
+  <!-- Shown only if no photo is loaded -->
+  <div id="welcome" hidden>
+    <h1>Night Drone Light Show</h1>
+    <p>Turn any photo into a living sky portrait formed by glowing drones.<br />
+       Your photo stays on your computer: nothing is uploaded.</p>
+    <label class="button">Choose a photo<input id="picker" type="file" accept="image/*" hidden /></label>
+    <p class="small">or drop one anywhere on this page</p>
+  </div>
+
+  <div id="toast" hidden></div>
+  <button id="sound-btn" type="button" aria-label="Toggle sky-shot sound">🔊 Play with Sound</button>
+
+  <script src="portrait.js"></script>
+  <!-- Your own photo + settings (created by tools/embed-photo.js) -->
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>
